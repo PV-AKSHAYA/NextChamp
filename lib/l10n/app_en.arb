@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+  "appTitle": "NextChamp",
+  "showLeaderboard": "Show Leaderboard",
+  "viewAchievements": "View Achievements",
+  "reviewUpload": "Review Upload",
+  "viewPerformances": "View Performances",
+  "languagePreference": "Language Preference",
+  "resultsMessage": "Your performance results will appear here."
+}

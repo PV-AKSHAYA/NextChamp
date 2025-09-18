@@ -9,6 +9,7 @@ import 'leaderboard_page.dart'; // Make sure this file exists and provides UserS
 import 'widgets/animated_badge.dart';
 import 'widgets/progress_badge.dart';
 import 'auth_screen.dart';
+import 'l10n/app_localizations.dart';
 import 'video_playback_screen.dart';
 import 'performance_chart.dart'; // Ensure this exports PerformanceChart widget
 import 'package:flutter_localizations/flutter_localizations.dart';
