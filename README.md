@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # sportstalentapp
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# NextChamp
+>>>>>>> 0221973c5d896fc9b534aae70d54c65e405d0f0d
